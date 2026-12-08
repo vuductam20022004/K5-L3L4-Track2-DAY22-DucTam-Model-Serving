@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 88,
+ "max_vi_drop_pts": 5,
+ "why": "Giữ độ lệch phân phối thấp (mean KLD <= 0.05, trùng token đầu >= 88%) và điểm trên 30 tác vụ LogiX tiếng Việt không giảm quá 5 điểm % so với bản chuẩn để đảm bảo độ tin cậy của Trợ lý Vận hành."
 }
